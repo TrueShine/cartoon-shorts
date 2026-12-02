@@ -1,0 +1,2 @@
+# Verified CPU raster renderer; NumPy is installed by skia-python.
+skia-python==144.1

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="카툰 숏츠의 12가지 그림체를 재생하고, 원하는 스타일로 나만의 숏츠를 만들어 보세요.">
+  <title>카툰 숏츠 | 스타일 갤러리</title>
+  <link rel="stylesheet" href="./gallery.css">
+  <script defer src="./gallery/scenes.js"></script>
+  <script defer src="./gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#gallery">갤러리로 건너뛰기</a>
+  <div class="page">
+    <header>
+      <a class="brand" href="./" aria-label="카툰 숏츠 홈"><b lang="en">Cartoon Shorts</b><span>카툰 숏츠</span></a>
+      <nav aria-label="주요 메뉴"><a href="#install">스킬 설치</a><a href="https://github.com/TrueShine/cartoon-shorts" lang="en">GitHub ↗</a></nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <h1 id="hero-heading">어떤 만화로<br>시작할까요<span>.</span></h1>
+        <p>움직임까지 골라 쓰는 <strong>12가지</strong> 카툰 스타일.</p>
+      </section>
+      <section id="gallery" aria-labelledby="gallery-heading">
+        <div class="gallery-top">
+          <h2 id="gallery-heading">스타일 갤러리 <span id="count" aria-live="polite"></span></h2>
+          <label class="search">스타일 검색<input type="search" id="search" placeholder="스타일 또는 참고 작품" autocomplete="off"></label>
+        </div>
+        <div id="filters" role="group" aria-label="장르 필터"></div>
+        <p id="status" role="status">스타일을 불러오는 중입니다.</p>
+        <noscript>움직이는 갤러리를 보려면 JavaScript를 켜세요. <a href="https://github.com/TrueShine/cartoon-shorts">GitHub에서 스타일 보기</a></noscript>
+        <div id="cards"></div>
+      </section>
+      <section id="install" aria-labelledby="install-heading">
+        <h2 id="install-heading">내 숏츠 만들기<span>.</span></h2>
+        <div>
+          <p>Codex 개인 스킬 폴더에 설치하세요.</p>
+          <div class="command"><code id="install-command">git clone https://github.com/TrueShine/cartoon-shorts.git "${CODEX_HOME:-$HOME/.codex}/skills/cartoon-shorts"</code><button type="button" id="copy-install">명령 복사</button></div>
+          <p>새 대화에서 <code>$cartoon-shorts</code>와 원하는 스타일을 입력하세요. 공감 코미디·지식 설명·캐릭터 연재를 Canvas, AI 또는 혼합 방식으로 제작합니다. Python 작화 예제는 추격 슬랩스틱·그래픽 액션·과장 상황극 세 스타일을 지원합니다.</p>
+        </div>
+      </section>
+    </main>
+    <footer><b lang="en">Cartoon Shorts</b><span>갤러리의 6초 동작 연구는 참고 작품의 시각 언어를 바탕으로 만든 오리지널 코드 샘플입니다.</span></footer>
+  </div>
+  <dialog id="copy-dialog"><form method="dialog"><h2>텍스트 복사</h2><p>아래 선택된 텍스트를 복사하세요.</p><textarea readonly aria-label="복사할 텍스트"></textarea><button>닫기</button></form></dialog>
+  <div id="notice" class="sr-only" role="status"></div>
+</body>
+</html>

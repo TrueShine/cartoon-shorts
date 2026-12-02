@@ -1,0 +1,4 @@
+interface:
+  display_name: "카툰 숏츠"
+  short_description: "고정 캐릭터와 표정·동작을 활용한 2D 카툰 숏츠 기획·제작"
+  default_prompt: "$cartoon-shorts 직장인 고양이를 주인공으로 30초짜리 공감 코미디 숏츠를 만들어 줘."

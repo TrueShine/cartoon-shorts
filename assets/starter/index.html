@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>귤 모자</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff1c9; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  nav { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+    display: flex; gap: .6rem; padding: .5rem .8rem; border-radius: 2rem;
+    background: white; align-items: center; }
+  nav[hidden] { display: none; }
+</style>
+<canvas id="film" aria-label="귤을 튀겨 올려 머리 위에 받는 고양이"></canvas>
+<nav hidden aria-label="미리보기">
+  <button type="button" id="play">재생</button>
+  <input id="seek" aria-label="재생 위치" type="range" min="0" max="6" step=".01" value="0">
+</nav>
+<script src="./film.js"></script>
+</html>
