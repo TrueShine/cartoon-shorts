@@ -1,6 +1,8 @@
 .DS_Store
 node_modules/
 .venv/
+.omc/
+.omx/
 __pycache__/
 .env
 .env.*
